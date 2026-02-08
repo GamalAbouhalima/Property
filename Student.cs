@@ -14,7 +14,7 @@ namespace test
             }
             set { 
 
-                if(value > 0 && value < 5)
+                if(value > 0 && value <= 4)
                 {
                     grade= value;
                 }

@@ -2,15 +2,15 @@
 {
     internal class Program
     {
-        
+
         static void Main(string[] args)
         {
 
-            Student s1 = new Student("Gamal", 1, "cairo",29, -5);
+            Student s1 = new Student("Gamal", 1, "cairo", 29, -5);
             Console.WriteLine($"Welcom : {s1.Name}");
             Console.WriteLine("------------------------------------------------------");
-            s1.Name = "Khaled"; // set new name 
-        
+            s1.Name = "Khaled"; // set new name  --> I can Edit on Name Becaue it is not private 
+
             Console.WriteLine(s1.Name); // get current name
             Console.WriteLine(s1.Id);
             Console.WriteLine(s1.Address);
@@ -21,9 +21,9 @@
             {
                 Console.WriteLine("Done");
             }
-           //------------------------------------------------------//
+            //------------------------------------------------------//
             Console.WriteLine("------------------------------------------------------");
-            Student s2 = new Student("Ali", 2, "alex", 25,3.9);
+            Student s2 = new Student("Ali", 2, "alex", 25, 3.9);
             Console.WriteLine($"Welcom : {s2.Name}");
             Console.WriteLine(s2.Name);
             Console.WriteLine(s2.Id);
